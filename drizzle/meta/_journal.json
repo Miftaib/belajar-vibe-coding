@@ -8,6 +8,13 @@
       "when": 1779783533245,
       "tag": "0000_tan_boomerang",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1780305447499,
+      "tag": "0001_lucky_prima",
+      "breakpoints": true
     }
   ]
 }
